@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-error": "#ffffff",
+                        "secondary-container": "#8455ef",
+                        "on-secondary-container": "#fffbff",
+                        "inverse-primary": "#c0c1ff",
+                        "surface-container": "#efecf8",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#494bd6",
+                        "surface-container-low": "#f5f2fe",
+                        "on-secondary-fixed": "#23005c",
+                        "tertiary-fixed": "#ffdadb",
+                        "primary-container": "#6063ee",
+                        "outline-variant": "#c7c4d7",
+                        "surface-container-high": "#e9e6f3",
+                        "tertiary-fixed-dim": "#ffb2b7",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "on-primary-fixed": "#07006c",
+                        "tertiary-container": "#dc2c4f",
+                        "surface-bright": "#fcf8ff",
+                        "on-tertiary-fixed": "#40000d",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1b1b23",
+                        "primary-fixed": "#e1e0ff",
+                        "on-primary-container": "#fffbff",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf8ff",
+                        "tertiary": "#b90538",
+                        "on-surface-variant": "#464554",
+                        "outline": "#767586",
+                        "primary-fixed-dim": "#c0c1ff",
+                        "on-tertiary-fixed-variant": "#92002a",
+                        "surface-dim": "#dbd8e4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#6b38d4",
+                        "surface-variant": "#e4e1ed",
+                        "on-primary-fixed-variant": "#2f2ebe",
+                        "surface-container-highest": "#e4e1ed",
+                        "inverse-surface": "#303038",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "on-tertiary-container": "#fffbff",
+                        "inverse-on-surface": "#f2effb",
+                        "primary": "#4648d4",
+                        "surface": "#fcf8ff",
+                        "on-surface": "#1b1b23",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#e9ddff"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-[#FCF8FF]/80 dark:bg-slate-950/80 backdrop-blur-xl docked full-width top-0 sticky z-50 bg-gradient-to-b from-[#F5F2FE] to-transparent shadow-[0px_12px_32px_rgba(27,27,35,0.06)] h-16 w-full flex justify-between items-center px-8">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black tracking-tighter text-indigo-700 dark:text-indigo-300">Affectra</span>
+<nav class="hidden md:flex gap-6 items-center font-['Inter'] antialiased text-sm font-medium tracking-tight"><a class="text-indigo-700 dark:text-indigo-300 font-bold border-b-2 border-indigo-600 pb-1" href="#">Dashboard</a>
+<a class="text-[#464554] dark:text-slate-400 hover:text-indigo-500 transition-colors" href="#">Riwayat Sesi</a></nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-white/50 p-2 rounded-full transition-all active:scale-95 duration-200">notifications</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-white/50 p-2 rounded-full transition-all active:scale-95 duration-200">settings</button>
+<div class="flex items-center gap-3 ml-2 border-l border-outline-variant/30 pl-4">
+<img alt="Student avatar" class="w-8 h-8 rounded-full border border-indigo-100" data-alt="close-up portrait of a smiling young student with a friendly expression and tidy hair, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoCYWfVtrEcIEgpF4GlPkE3dGTjEwQ7mLjOVq9ZR6LmyeDsUaGdbiv7gqLBlbTbm_v9HhkOM_IcldId4kfmzG267A6A8l2xiCRFjWXfJB4hR83evSdlT-6LSyDPoOUs4oRXLOhNeDokQLCdwPTJbnLv-hL2ELbr8fdFqATvBIHFHnr4CFcdhSehRxnWpxAphf-0vuZ4TprisNPiMOaBQHAvNGVnykVb2jedDZ2GGkLac4tIUQgjHKl1LF2awjwxmPm_zWMe7IXVw"/>
+<span class="text-sm font-semibold text-on-surface hidden sm:block">Ahmad</span>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 lg:px-12">
+<!-- Greeting Header -->
+<section class="mb-16">
+<h1 class="text-5xl font-black tracking-tight text-on-surface mb-2">Hai, Ahmad!</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl">Mari lanjutkan perjalanan belajarmu hari ini. Kamu memiliki 2 sesi aktif yang menunggu responmu.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<!-- SESI AKTIF SECTION -->
+<section class="lg:col-span-8">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-xs font-bold tracking-[0.15em] text-on-surface-variant uppercase">SESI AKTIF</h2>
+<div class="h-px flex-1 bg-outline-variant/20 ml-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Active Session Card 1 -->
+<div class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary to-primary-container p-8 text-on-primary shadow-[0px_12px_32px_rgba(70,72,212,0.15)] transition-all hover:-translate-y-1">
+<div class="absolute top-0 right-0 p-4 opacity-20 transform translate-x-4 -translate-y-4">
+<span class="material-symbols-outlined text-8xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<div class="relative z-10 flex flex-col h-full">
+<span class="text-[10px] font-bold tracking-widest uppercase opacity-80 mb-2">ETIKA PROFESI</span>
+<h3 class="text-2xl font-bold mb-6 leading-tight">Dilema Moral di Era Kecerdasan Buatan</h3>
+<div class="mt-auto">
+<button class="flex items-center gap-2 bg-white text-primary px-6 py-3 rounded-xl font-bold text-sm hover:bg-surface-container-lowest transition-colors active:scale-95">
+                                    Mulai Chat
+                                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Active Session Card 2 -->
+<div class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-secondary to-secondary-container p-8 text-on-primary shadow-[0px_12px_32px_rgba(107,56,212,0.15)] transition-all hover:-translate-y-1">
+<div class="absolute top-0 right-0 p-4 opacity-20 transform translate-x-4 -translate-y-4">
+<span class="material-symbols-outlined text-8xl" style="font-variation-settings: 'FILL' 1;">forum</span>
+</div>
+<div class="relative z-10 flex flex-col h-full">
+<span class="text-[10px] font-bold tracking-widest uppercase opacity-80 mb-2">KOMUNIKASI EFEKTIF</span>
+<h3 class="text-2xl font-bold mb-6 leading-tight">Teknik Mendengarkan Aktif dalam Konflik</h3>
+<div class="mt-auto">
+<button class="flex items-center gap-2 bg-white text-secondary px-6 py-3 rounded-xl font-bold text-sm hover:bg-surface-container-lowest transition-colors active:scale-95">
+                                    Mulai Chat
+                                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Style Insight Card -->
+<div class="mt-10 p-8 rounded-3xl bg-surface-container-low border-none flex flex-col md:flex-row gap-8 items-center">
+<div class="w-24 h-24 flex-shrink-0 bg-white rounded-2xl flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-4xl text-indigo-600" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<h4 class="text-xl font-bold text-on-surface mb-2">Insight Mingguan</h4>
+<p class="text-on-surface-variant leading-relaxed">Kamu menunjukkan peningkatan 15% pada dimensi <strong>Valuing</strong> melalui partisipasi aktifmu di forum diskusi kelas.</p>
+</div>
+</div>
+</section>
+<!-- RIWAYAT TERAKHIR SECTION -->
+<aside class="lg:col-span-4">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-xs font-bold tracking-[0.15em] text-on-surface-variant uppercase">RIWAYAT TERAKHIR</h2>
+</div>
+<div class="space-y-4">
+<!-- History Item 1 -->
+<div class="glass-card border border-outline-variant/10 p-5 rounded-2xl flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-outline uppercase tracking-wider mb-1">2 jam yang lalu</span>
+<h5 class="font-bold text-on-surface">Manajemen Stress</h5>
+</div>
+<span class="px-3 py-1 bg-amber-100 text-amber-700 text-[10px] font-black rounded-full uppercase tracking-tighter flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">circle</span>
+                                Responding
+                            </span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">"Saya merasa lebih tenang setelah memahami bahwa kontrol diri dimulai dari..."</p>
+</div>
+<!-- History Item 2 -->
+<div class="glass-card border border-outline-variant/10 p-5 rounded-2xl flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-outline uppercase tracking-wider mb-1">Kemarin</span>
+<h5 class="font-bold text-on-surface">Keadilan Sosial</h5>
+</div>
+<span class="px-3 py-1 bg-sky-100 text-sky-700 text-[10px] font-black rounded-full uppercase tracking-tighter flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">circle</span>
+                                Receiving
+                            </span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Memperhatikan video studi kasus tentang ketimpangan ekonomi global.</p>
+</div>
+<!-- History Item 3 -->
+<div class="glass-card border border-outline-variant/10 p-5 rounded-2xl flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-outline uppercase tracking-wider mb-1">3 hari lalu</span>
+<h5 class="font-bold text-on-surface">Kempemimpinan</h5>
+</div>
+<span class="px-3 py-1 bg-violet-100 text-violet-700 text-[10px] font-black rounded-full uppercase tracking-tighter flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">circle</span>
+                                Organization
+                            </span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Menyusun skala prioritas nilai dalam pengambilan keputusan tim.</p>
+</div>
+<button class="w-full py-4 text-primary text-sm font-bold flex items-center justify-center gap-2 hover:bg-primary-fixed/30 rounded-xl transition-all">
+                        Lihat Semua Riwayat
+                        <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</aside>
+</div>
+</main>
+<!-- Bottom Navigation for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface-container-lowest shadow-[0px_-4px_16px_rgba(0,0,0,0.05)] px-6 py-4 flex justify-between items-center z-50">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="text-[10px] font-bold uppercase">Dashboard</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] font-bold uppercase">Library</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold uppercase">Progress</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase">Profile</span>
+</button>
+</nav>
+<!-- Background Decoration -->
+<div class="fixed top-0 right-0 -z-10 w-1/3 h-1/2 bg-gradient-to-bl from-primary/5 to-transparent blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-0 left-0 -z-10 w-1/3 h-1/2 bg-gradient-to-tr from-secondary/5 to-transparent blur-[120px] pointer-events-none"></div>
+</body></html>

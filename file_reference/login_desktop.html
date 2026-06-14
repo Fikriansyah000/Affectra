@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Affectra - Masuk</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "secondary-container": "#8455ef",
+              "on-secondary-container": "#fffbff",
+              "inverse-primary": "#c0c1ff",
+              "surface-container": "#efecf8",
+              "on-primary": "#ffffff",
+              "surface-tint": "#494bd6",
+              "surface-container-low": "#f5f2fe",
+              "on-secondary-fixed": "#23005c",
+              "tertiary-fixed": "#ffdadb",
+              "primary-container": "#6063ee",
+              "outline-variant": "#c7c4d7",
+              "surface-container-high": "#e9e6f3",
+              "tertiary-fixed-dim": "#ffb2b7",
+              "on-secondary-fixed-variant": "#5516be",
+              "on-primary-fixed": "#07006c",
+              "tertiary-container": "#dc2c4f",
+              "surface-bright": "#fcf8ff",
+              "on-tertiary-fixed": "#40000d",
+              "on-secondary": "#ffffff",
+              "on-background": "#1b1b23",
+              "primary-fixed": "#e1e0ff",
+              "on-primary-container": "#fffbff",
+              "error-container": "#ffdad6",
+              "background": "#fcf8ff",
+              "tertiary": "#b90538",
+              "on-surface-variant": "#464554",
+              "outline": "#767586",
+              "primary-fixed-dim": "#c0c1ff",
+              "on-tertiary-fixed-variant": "#92002a",
+              "surface-dim": "#dbd8e4",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary": "#6b38d4",
+              "surface-variant": "#e4e1ed",
+              "on-primary-fixed-variant": "#2f2ebe",
+              "surface-container-highest": "#e4e1ed",
+              "inverse-surface": "#303038",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#d0bcff",
+              "on-tertiary-container": "#fffbff",
+              "inverse-on-surface": "#f2effb",
+              "primary": "#4648d4",
+              "surface": "#fcf8ff",
+              "on-surface": "#1b1b23",
+              "on-error-container": "#93000a",
+              "secondary-fixed": "#e9ddff"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center p-4">
+<!-- Background Gradient and Decorative Blobs -->
+<div class="fixed inset-0 -z-10 bg-gradient-to-br from-primary via-secondary to-tertiary-container overflow-hidden">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-primary-container/30 blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] rounded-full bg-secondary-container/20 blur-[120px]"></div>
+</div>
+<!-- Login Card Container -->
+<main class="w-full max-w-md">
+<div class="bg-surface-container-lowest/70 backdrop-blur-2xl rounded-[32px] p-10 shadow-[0px_12px_32px_rgba(27,27,35,0.06)] border border-outline-variant/15 flex flex-col items-center">
+<!-- Logo Section -->
+<div class="mb-8 flex flex-col items-center">
+<div class="w-16 h-16 bg-gradient-to-br from-primary to-primary-container rounded-2xl flex items-center justify-center mb-4 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary text-4xl" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<h1 class="text-3xl font-black tracking-tighter text-on-surface mb-2">Affectra</h1>
+<p class="text-on-surface-variant text-center font-medium leading-relaxed">Selamat datang kembali! Mari lanjutkan perjalanan belajarmu bersama mentor cerdas.</p>
+</div>
+<!-- Login Form -->
+<form class="w-full space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1" for="email">Alamat Email</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-xl">mail</span>
+</div>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-200" id="email" placeholder="nama@email.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center px-1">
+<label class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant" for="password">Kata Sandi</label>
+<a class="text-xs font-bold text-primary hover:text-primary-container transition-colors" href="#">Lupa sandi?</a>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-xl">lock</span>
+</div>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-200" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold py-4 rounded-2xl shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all duration-200 ease-out" type="submit">
+                    MASUK
+                </button>
+</form>
+<!-- Social Login Divider -->
+<div class="w-full flex items-center gap-4 my-8">
+<div class="h-[1px] flex-1 bg-outline-variant/30"></div>
+<span class="text-[10px] font-bold text-outline uppercase tracking-[0.2em]">Atau masuk dengan</span>
+<div class="h-[1px] flex-1 bg-outline-variant/30"></div>
+</div>
+<!-- Social Login Icons -->
+<div class="flex gap-4 mb-8">
+<button class="p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<img alt="Google" class="w-5 h-5 grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100" data-alt="Google colorful logo icon on transparent background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFXG_rbrFFozdxHBys1tRk0uihd7wIzIEEEfD4-hXTaJP4LP9Bhl7j4a7CZCJ3UIXXCmr77aL2l2yBF_JNDuC11Bf9nWuIXZSjCHedP5nI1kHe8BPwfBARxurQI65K3AAfsw0wgcRlEXI0iv6uJv_jetdml0J91Ca7my3e3KJF8hDwk0IYICSjzqUBY5AXDLS3Sax-W9t-T6xa9fyo_SnqYSg9IgP-F4zX5JS1gT_gN15KDwhPs_gkyH6Oj1oBWIOe1XsNjNzw7w"/>
+</button>
+<button class="p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">ios</span>
+</button>
+</div>
+<!-- Footer Link -->
+<div class="text-sm font-medium text-on-surface-variant">
+                Belum punya akun? 
+                <a class="text-primary font-bold hover:underline underline-offset-4 decoration-2" href="#">Daftar di sini</a>
+</div>
+</div>
+<!-- Secondary Utility Footer -->
+<footer class="mt-8 flex justify-center gap-6 text-[11px] font-bold uppercase tracking-widest text-on-primary/60">
+<a class="hover:text-on-primary transition-colors" href="#">Syarat &amp; Ketentuan</a>
+<a class="hover:text-on-primary transition-colors" href="#">Kebijakan Privasi</a>
+<a class="hover:text-on-primary transition-colors" href="#">Bantuan</a>
+</footer>
+</main>
+</body></html>

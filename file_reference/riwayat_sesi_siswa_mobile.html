@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#f0ecf3",
+                    "on-surface-variant": "#464554",
+                    "surface": "#fcf8ff",
+                    "on-tertiary-fixed-variant": "#7a2f00",
+                    "tertiary-fixed-dim": "#ffb693",
+                    "on-tertiary-fixed": "#351000",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f6f2f9",
+                    "on-tertiary-container": "#ffcab2",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#06006c",
+                    "inverse-on-surface": "#f3eff6",
+                    "on-secondary-fixed": "#23005c",
+                    "on-primary-container": "#d1d1ff",
+                    "outline-variant": "#c6c5d7",
+                    "on-background": "#1c1b20",
+                    "surface-tint": "#484bd6",
+                    "outline": "#767586",
+                    "on-secondary-fixed-variant": "#5516be",
+                    "on-secondary-container": "#fffbff",
+                    "background": "#fcf8ff",
+                    "on-error": "#ffffff",
+                    "secondary": "#6b38d4",
+                    "primary-fixed": "#e1e0ff",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e5e1e8",
+                    "primary": "#2c2abc",
+                    "primary-fixed-dim": "#c0c1ff",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#dcd9df",
+                    "primary-container": "#4648d4",
+                    "secondary-container": "#8455ef",
+                    "tertiary-fixed": "#ffdbcc",
+                    "on-surface": "#1c1b20",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#9d3f00",
+                    "surface-bright": "#fcf8ff",
+                    "on-primary-fixed-variant": "#2e2ebe",
+                    "secondary-fixed-dim": "#d0bcff",
+                    "surface-container-high": "#eae7ee",
+                    "surface-container-highest": "#e5e1e8",
+                    "tertiary": "#772e00",
+                    "secondary-fixed": "#e9ddff",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#313035",
+                    "inverse-primary": "#c0c1ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #fcf8ff; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow { box-shadow: 0px 12px 32px rgba(27, 27, 35, 0.06); }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="text-on-surface antialiased pb-32">
+<!-- Top AppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#FCF8FF] dark:bg-slate-950 flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-slate-500 hover:bg-[#F0ECF3] transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Inter'] text-[1.5rem] font-semibold tracking-tight text-[#4648D4] dark:text-indigo-400">Affectra</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a cheerful young student with short hair in a bright academic setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD1auakO9CGnxCvqRerbS_gUdGNOb_Zfo4Usxv0CI4VzFSWimFi8DeZDwGXoVN_0FV4pY2mm-ujTvauZT5wPE51INpGqdsSKLJnokP-zmiE8Xju96JSMe5562SiQM0R_dD0thCOxQ9h7eTIB3qOSCLyq2G7h26L91R6AmgBN1-py6peDJjCjDoHzvpu32OCvRZMjA1s1azTkz9CQAK920vGNNJ6npZHVOYYHHZlsaI2O8VUAKxfKqXuKVHvmqYTcKmtLKjyahRgqk"/>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto">
+<!-- Hero Editorial Section -->
+<section class="mb-12">
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 text-on-surface">Jejak Belajar, <br/><span class="text-primary italic">Scholar.</span></h2>
+<p class="text-on-surface-variant max-w-md leading-relaxed">Pantau perkembangan afektif Anda melalui setiap sesi asesmen yang telah diselesaikan.</p>
+</section>
+<!-- Stats Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="md:col-span-2 bg-surface-container-lowest editorial-shadow rounded-[2rem] p-8 flex flex-col justify-between min-h-[200px] relative overflow-hidden">
+<div class="z-10">
+<p class="text-label-md font-medium text-primary uppercase tracking-widest mb-2">Pencapaian Tertinggi</p>
+<h3 class="text-3xl font-bold mb-1">Characterization</h3>
+<p class="text-on-surface-variant">Anda menunjukkan konsistensi nilai yang luar biasa pada topik Biologi.</p>
+</div>
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined text-[12rem]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<div class="bg-primary-container text-on-primary-container rounded-[2rem] p-8 flex flex-col justify-center items-center text-center editorial-shadow">
+<span class="text-5xl font-black mb-2">12</span>
+<p class="font-medium">Sesi Selesai</p>
+<div class="mt-4 px-4 py-1 bg-white/20 rounded-full text-xs">Bulan ini</div>
+</div>
+</div>
+<!-- Assessment List Section -->
+<div class="space-y-4">
+<div class="flex items-center justify-between px-4 mb-4">
+<h3 class="font-semibold text-xl">Daftar Sesi</h3>
+<button class="text-sm font-medium text-primary flex items-center gap-1">
+                    Filter <span class="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+<!-- List Item: Characterization -->
+<div class="group bg-surface-container-lowest hover:bg-surface-container-low transition-colors duration-300 rounded-[1.5rem] p-5 flex flex-col md:flex-row md:items-center gap-4 editorial-shadow border border-transparent hover:border-outline-variant/10">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-primary tracking-tighter">BIOLOGI</span>
+<span class="text-xs text-outline">•</span>
+<span class="text-xs text-on-surface-variant font-medium">Pertemuan 2/4</span>
+</div>
+<h4 class="text-lg font-bold">Struktur Sel &amp; Fotosintesis</h4>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Level Afektif</span>
+<div class="flex items-center bg-rose-50 dark:bg-rose-950/30 rounded-lg overflow-hidden pr-3">
+<div class="w-1 h-8 bg-rose-500"></div>
+<span class="ml-2 text-sm font-semibold text-rose-700 dark:text-rose-400">Characterization</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- List Item: Organizing (Violet) -->
+<div class="group bg-surface-container-low/50 hover:bg-surface-container transition-colors duration-300 rounded-[1.5rem] p-5 flex flex-col md:flex-row md:items-center gap-4 border border-transparent">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-primary tracking-tighter">FISIKA</span>
+<span class="text-xs text-outline">•</span>
+<span class="text-xs text-on-surface-variant font-medium">Pertemuan 1/3</span>
+</div>
+<h4 class="text-lg font-bold">Hukum Newton &amp; Gaya</h4>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Level Afektif</span>
+<div class="flex items-center bg-violet-50 dark:bg-violet-950/30 rounded-lg overflow-hidden pr-3">
+<div class="w-1 h-8 bg-violet-500"></div>
+<span class="ml-2 text-sm font-semibold text-violet-700 dark:text-violet-400">Organization</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- List Item: In Analysis (⏳) -->
+<div class="group bg-surface-container-lowest opacity-80 rounded-[1.5rem] p-5 flex flex-col md:flex-row md:items-center gap-4 editorial-shadow italic">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-slate-400 tracking-tighter">KIMIA</span>
+<span class="text-xs text-outline">•</span>
+<span class="text-xs text-on-surface-variant font-medium">Pertemuan 1/4</span>
+</div>
+<h4 class="text-lg font-bold text-slate-500">Teori Atom &amp; Konfigurasi</h4>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Status</span>
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container rounded-full border border-outline-variant/20">
+<span class="text-sm">⏳ Sedang dianalisis...</span>
+</div>
+</div>
+<div class="w-10 h-10"></div>
+</div>
+</div>
+<!-- List Item: Valuing (Emerald) -->
+<div class="group bg-surface-container-lowest hover:bg-surface-container-low transition-colors duration-300 rounded-[1.5rem] p-5 flex flex-col md:flex-row md:items-center gap-4 editorial-shadow border border-transparent">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-primary tracking-tighter">BIOLOGI</span>
+<span class="text-xs text-outline">•</span>
+<span class="text-xs text-on-surface-variant font-medium">Pertemuan 1/4</span>
+</div>
+<h4 class="text-lg font-bold">Klasifikasi Mahkluk Hidup</h4>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Level Afektif</span>
+<div class="flex items-center bg-emerald-50 dark:bg-emerald-950/30 rounded-lg overflow-hidden pr-3">
+<div class="w-1 h-8 bg-emerald-500"></div>
+<span class="ml-2 text-sm font-semibold text-emerald-700 dark:text-emerald-400">Valuing</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- List Item: Responding (Amber) -->
+<div class="group bg-surface-container-low/50 hover:bg-surface-container transition-colors duration-300 rounded-[1.5rem] p-5 flex flex-col md:flex-row md:items-center gap-4 border border-transparent">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-primary tracking-tighter">MATEMATIKA</span>
+<span class="text-xs text-outline">•</span>
+<span class="text-xs text-on-surface-variant font-medium">Pertemuan 3/5</span>
+</div>
+<h4 class="text-lg font-bold">Logika &amp; Himpunan</h4>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Level Afektif</span>
+<div class="flex items-center bg-amber-50 dark:bg-amber-950/30 rounded-lg overflow-hidden pr-3">
+<div class="w-1 h-8 bg-amber-500"></div>
+<span class="ml-2 text-sm font-semibold text-amber-700 dark:text-amber-400">Responding</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- List Item: Receiving (Blue) -->
+<div class="group bg-surface-container-lowest hover:bg-surface-container-low transition-colors duration-300 rounded-[1.5rem] p-5 flex flex-col md:flex-row md:items-center gap-4 editorial-shadow border border-transparent">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-primary tracking-tighter">SEJARAH</span>
+<span class="text-xs text-outline">•</span>
+<span class="text-xs text-on-surface-variant font-medium">Pertemuan 1/2</span>
+</div>
+<h4 class="text-lg font-bold">Peradaban Kuno Dunia</h4>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Level Afektif</span>
+<div class="flex items-center bg-blue-50 dark:bg-blue-950/30 rounded-lg overflow-hidden pr-3">
+<div class="w-1 h-8 bg-blue-500"></div>
+<span class="ml-2 text-sm font-semibold text-blue-700 dark:text-blue-400">Receiving</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/60 dark:bg-slate-900/60 backdrop-blur-xl shadow-[0px_-12px_32px_rgba(27,27,35,0.06)] rounded-t-3xl border-t border-white/15">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:opacity-80 transition-opacity active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-['Inter'] text-[0.75rem] font-medium">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:opacity-80 transition-opacity active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-['Inter'] text-[0.75rem] font-medium">Sesi</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#F0ECF3] dark:bg-indigo-900/40 text-[#2C2ABC] dark:text-indigo-200 rounded-2xl px-5 py-2 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Inter'] text-[0.75rem] font-medium">Riwayat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:opacity-80 transition-opacity active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Inter'] text-[0.75rem] font-medium">Profil</span>
+</a>
+</nav>
+</body></html>

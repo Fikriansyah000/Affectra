@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Affectra Student Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#ffdbcc",
+                        "secondary-fixed": "#e9ddff",
+                        "primary-fixed-dim": "#c0c1ff",
+                        "secondary": "#6b38d4",
+                        "primary-container": "#4648d4",
+                        "on-background": "#1c1b20",
+                        "tertiary-container": "#9d3f00",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#f0ecf3",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#eae7ee",
+                        "on-tertiary-container": "#ffcab2",
+                        "tertiary": "#772e00",
+                        "primary": "#2c2abc",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#351000",
+                        "on-primary-fixed-variant": "#2e2ebe",
+                        "outline-variant": "#c6c5d7",
+                        "surface-container-highest": "#e5e1e8",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "surface-container-low": "#f6f2f9",
+                        "surface": "#fcf8ff",
+                        "inverse-surface": "#313035",
+                        "secondary-container": "#8455ef",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "primary-fixed": "#e1e0ff",
+                        "surface-variant": "#e5e1e8",
+                        "on-primary-container": "#d1d1ff",
+                        "tertiary-fixed-dim": "#ffb693",
+                        "on-surface-variant": "#464554",
+                        "surface-tint": "#484bd6",
+                        "on-secondary-container": "#fffbff",
+                        "on-error-container": "#93000a",
+                        "background": "#fcf8ff",
+                        "outline": "#767586",
+                        "inverse-primary": "#c0c1ff",
+                        "on-surface": "#1c1b20",
+                        "surface-dim": "#dcd9df",
+                        "surface-bright": "#fcf8ff",
+                        "on-secondary-fixed": "#23005c",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7a2f00",
+                        "on-primary-fixed": "#06006c",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f3eff6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #FCF8FF; color: #1C1B20; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-effect { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#F0ECF3] dark:bg-slate-900 transition-colors">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-2xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest border-2 border-primary/10">
+<img alt="Student Profile Photo" class="w-full h-full object-cover" data-alt="Close-up portrait of a friendly young male student with a kind expression in soft, natural indoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATMuAHFEbyO76iv8tF6QvnjkYfTDUdHSOQxSVwkq35h80cQMXSkbcDiIQM7O91xHkZdXf5m7DmmF3hyN0tbEEBLCMwkJK0xTUXGSUljdDHeLyKJNh6e5oUjTIHnHs2ak5TWBUHajSVTORJnXUJkyBJF1BDJJJDxC8a9xW4lQy3nP-rvHUAy2Oamg6glNzMGW4Sq0ErIU237CZj6h7Ko_HXq2HQ0p9C_GElws6yUkpJKJSmOn48IvL9wgKFQdxgMCD4jku3HQWRBvw"/>
+</div>
+<h1 class="text-xl font-bold bg-gradient-to-r from-[#2C2ABC] to-[#4648D4] bg-clip-text text-transparent">Affectra</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-slate-500 hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 pt-8 space-y-10">
+<!-- Welcome Section -->
+<section class="space-y-2">
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface leading-tight">
+                Hai, Andi! 👋
+            </h2>
+<p class="text-on-surface-variant body-lg leading-relaxed max-w-[85%]">
+                Berikut sesi asesmen yang tersedia untukmu.
+            </p>
+</section>
+<!-- Active Sessions Section -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-on-surface-variant font-bold text-sm tracking-widest uppercase">Sesi Aktif</h3>
+<span class="text-primary font-semibold text-sm">Lihat Semua</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Card 1: Biologi -->
+<div class="bg-surface-container-lowest rounded-[24px] p-6 flex flex-col justify-between min-h-[220px] transition-transform hover:scale-[1.02] duration-300">
+<div class="space-y-4">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-wider uppercase">Biologi</span>
+<h4 class="text-xl font-bold text-on-surface">Fotosintesis</h4>
+</div>
+<div class="text-right">
+<p class="text-xs font-medium text-on-surface-variant">X-IPA-2</p>
+<p class="text-[10px] text-primary font-bold">Pertemuan 2/4</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-4 rounded-xl bg-gradient-to-r from-[#2C2ABC] to-[#4648D4] text-white font-bold text-sm shadow-[0px_12px_32px_rgba(44,42,188,0.15)] active:scale-95 transition-all">
+                        Mulai Chat
+                    </button>
+</div>
+<!-- Card 2: Matematika -->
+<div class="bg-surface-container-lowest rounded-[24px] p-6 flex flex-col justify-between min-h-[220px] transition-transform hover:scale-[1.02] duration-300">
+<div class="space-y-4">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<span class="bg-surface-container-high text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-bold tracking-wider uppercase">Matematika</span>
+<h4 class="text-xl font-bold text-on-surface">Integral</h4>
+</div>
+<div class="text-right">
+<p class="text-xs font-medium text-on-surface-variant">X-IPA-2</p>
+<p class="text-[10px] text-primary font-bold">Pertemuan 1/3</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-4 rounded-xl bg-gradient-to-r from-[#2C2ABC] to-[#4648D4] text-white font-bold text-sm shadow-[0px_12px_32px_rgba(44,42,188,0.15)] active:scale-95 transition-all">
+                        Mulai Chat
+                    </button>
+</div>
+</div>
+</section>
+<!-- Recent History Section -->
+<section class="space-y-6">
+<h3 class="text-on-surface-variant font-bold text-sm tracking-widest uppercase">RIWAYAT TERAKHIR</h3>
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="bg-surface-container-low rounded-[20px] p-4 flex items-center justify-between hover:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">science</span>
+</div>
+<div>
+<p class="text-on-surface font-semibold text-base">Fisika · Gaya Newton</p>
+<div class="flex items-center gap-2 mt-1">
+<div class="flex items-center gap-1.5 bg-white/60 px-2.5 py-0.5 rounded-full border-l-4 border-emerald-500 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+<span class="text-[10px] font-bold text-emerald-800 tracking-wide uppercase">Responding</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium">12 Jan 2024</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-low rounded-[20px] p-4 flex items-center justify-between hover:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">biotech</span>
+</div>
+<div>
+<p class="text-on-surface font-semibold text-base">Kimia · Atom</p>
+<div class="flex items-center gap-2 mt-1">
+<div class="flex items-center gap-1.5 bg-white/60 px-2.5 py-0.5 rounded-full border-l-4 border-amber-500 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+<span class="text-[10px] font-bold text-amber-800 tracking-wide uppercase">Receiving</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium">10 Jan 2024</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-6 bg-[#FCF8FF]/60 dark:bg-slate-950/60 backdrop-blur-xl border-t border-[#E5E1E8]/15 shadow-[0px_-12px_32px_rgba(27,27,35,0.06)] rounded-t-3xl">
+<!-- Beranda (Active) -->
+<a class="flex flex-col items-center justify-center text-[#2C2ABC] dark:text-[#4648D4] scale-110 transition-all active:scale-90 duration-200 group" href="#">
+<div class="p-1 rounded-xl bg-primary/5 mb-1">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<span class="font-['Inter'] text-[10px] font-bold tracking-tight uppercase">Beranda</span>
+</a>
+<!-- Sesi -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4648D4] dark:hover:text-[#2C2ABC] transition-all active:scale-90 duration-200" href="#">
+<div class="p-1 mb-1">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</div>
+<span class="font-['Inter'] text-[10px] font-medium tracking-tight uppercase">Sesi</span>
+</a>
+<!-- Riwayat -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4648D4] dark:hover:text-[#2C2ABC] transition-all active:scale-90 duration-200" href="#">
+<div class="p-1 mb-1">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</div>
+<span class="font-['Inter'] text-[10px] font-medium tracking-tight uppercase">Riwayat</span>
+</a>
+<!-- Profil -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4648D4] dark:hover:text-[#2C2ABC] transition-all active:scale-90 duration-200" href="#">
+<div class="p-1 mb-1">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</div>
+<span class="font-['Inter'] text-[10px] font-medium tracking-tight uppercase">Profil</span>
+</a>
+</nav>
+</body></html>

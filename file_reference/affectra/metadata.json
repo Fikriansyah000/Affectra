@@ -1,0 +1,6 @@
+{
+  "name": "Affectra",
+  "description": "A futuristic and elegant login screen with glassmorphism and animated organic shapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

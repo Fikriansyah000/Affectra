@@ -1,0 +1,6 @@
+{
+  "name": "The Empathic Scholar",
+  "description": "Registration page for The Empathic Scholar with a modern split-pane design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

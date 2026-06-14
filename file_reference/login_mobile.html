@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#fcf8ff",
+                      "on-tertiary-fixed": "#351000",
+                      "inverse-surface": "#313035",
+                      "secondary-container": "#8455ef",
+                      "tertiary-container": "#9d3f00",
+                      "surface": "#fcf8ff",
+                      "inverse-on-surface": "#f3eff6",
+                      "primary-fixed": "#e1e0ff",
+                      "on-background": "#1c1b20",
+                      "on-tertiary-container": "#ffcab2",
+                      "secondary-fixed-dim": "#d0bcff",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#f0ecf3",
+                      "surface-tint": "#484bd6",
+                      "outline": "#767586",
+                      "outline-variant": "#c6c5d7",
+                      "on-tertiary-fixed-variant": "#7a2f00",
+                      "tertiary-fixed-dim": "#ffb693",
+                      "surface-container-highest": "#e5e1e8",
+                      "tertiary": "#772e00",
+                      "tertiary-fixed": "#ffdbcc",
+                      "on-primary-fixed": "#06006c",
+                      "on-surface-variant": "#464554",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "on-secondary-fixed-variant": "#5516be",
+                      "error-container": "#ffdad6",
+                      "surface-container-low": "#f6f2f9",
+                      "surface-bright": "#fcf8ff",
+                      "secondary": "#6b38d4",
+                      "surface-dim": "#dcd9df",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e5e1e8",
+                      "surface-container-high": "#eae7ee",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-primary-container": "#d1d1ff",
+                      "secondary-fixed": "#e9ddff",
+                      "inverse-primary": "#c0c1ff",
+                      "primary": "#2c2abc",
+                      "error": "#ba1a1a",
+                      "primary-container": "#4648d4",
+                      "on-surface": "#1c1b20",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed-variant": "#2e2ebe",
+                      "on-secondary-fixed": "#23005c",
+                      "on-secondary-container": "#fffbff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Inter"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 12px 32px rgba(27, 27, 35, 0.06);
+        }
+        .input-focus-underline:focus-within {
+            border-bottom: 2px solid #2c2abc;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<header class="w-full top-0 bg-[#FCF8FF] dark:bg-slate-950 flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#2C2ABC] dark:text-[#4648D4]" style="font-size: 28px;">menu_book</span>
+<span class="font-['Inter'] headline-sm tracking-tight text-2xl font-bold italic text-[#2C2ABC] dark:text-[#4648D4]">Affectra</span>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center relative px-4 py-12 overflow-hidden">
+<!-- Background Decorative Elements for Editorial Feel -->
+<div class="absolute top-[-10%] left-[-5%] w-[40%] h-[60%] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-full blur-3xl opacity-50"></div>
+<div class="absolute bottom-[-10%] right-[-5%] w-[50%] h-[70%] bg-gradient-to-tl from-secondary-container/10 to-primary-container/10 rounded-full blur-3xl opacity-50"></div>
+<div class="z-10 w-full max-w-md">
+<!-- Intentional Asymmetry: Branding slightly offset -->
+<div class="mb-10 pl-4">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<h1 class="text-on-surface font-headline font-extrabold tracking-tight text-4xl">AFFECTRA</h1>
+</div>
+<p class="text-on-surface-variant font-body text-lg leading-relaxed max-w-[280px]">Affective Assess. Chatbot. A space for curated emotional intelligence.</p>
+</div>
+<!-- Login Card -->
+<div class="glass-card editorial-shadow rounded-xl p-8 border border-white/20">
+<form class="space-y-6">
+<div class="space-y-4">
+<!-- Email Field -->
+<div class="group">
+<label class="block text-on-surface-variant font-label text-xs uppercase tracking-widest mb-1.5 ml-1">Email Address</label>
+<div class="bg-surface-container-low rounded-xl px-4 py-3.5 input-focus-underline transition-all">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder-outline font-body text-base" placeholder="scholar@affectra.edu" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="group">
+<label class="block text-on-surface-variant font-label text-xs uppercase tracking-widest mb-1.5 ml-1">Password</label>
+<div class="bg-surface-container-low rounded-xl px-4 py-3.5 input-focus-underline transition-all">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder-outline font-body text-base" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer group">
+<div class="relative flex items-center">
+<input class="peer appearance-none w-5 h-5 rounded-md bg-surface-container-high border-none checked:bg-primary transition-colors cursor-pointer" type="checkbox"/>
+<span class="material-symbols-outlined absolute opacity-0 peer-checked:opacity-100 text-white text-[16px] left-[2px] pointer-events-none">check</span>
+</div>
+<span class="text-on-surface-variant font-label text-sm tracking-wide">Remember me</span>
+</label>
+<a class="text-primary font-label text-sm hover:underline transition-all" href="#">Forgot password?</a>
+</div>
+<button class="w-full py-4 rounded-xl bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold text-base tracking-wide editorial-shadow hover:opacity-90 active:scale-[0.98] transition-all uppercase" type="submit">
+                        MASUK
+                    </button>
+<div class="pt-4 text-center">
+<p class="text-on-surface-variant font-body text-sm">
+                            Belum punya akun? 
+                            <a class="text-secondary font-semibold hover:text-primary transition-colors ml-1" href="#">Daftar di sini</a>
+</p>
+</div>
+</form>
+</div>
+<!-- Reflection Chip (Asymmetric Decorative Element) -->
+<div class="mt-12 flex justify-end">
+<div class="glass-card py-2.5 px-4 rounded-full editorial-shadow flex items-center gap-3 border border-white/20">
+<div class="w-1 h-4 bg-violet-500 rounded-full"></div>
+<span class="text-on-surface font-label text-xs tracking-widest uppercase">The Empathic Scholar</span>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-transparent text-[#1C1B20] dark:text-slate-300 font-['Inter'] label-md uppercase tracking-widest w-full py-8 flex flex-col md:flex-row gap-4 items-center justify-center text-center w-full mt-auto">
+<span>© 2024 Affectra. Cultivating Emotional Intelligence.</span>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-[#4648D4] transition-colors" href="#">Privacy</a>
+<a class="text-slate-400 hover:text-[#4648D4] transition-colors" href="#">Terms</a>
+<a class="text-slate-400 hover:text-[#4648D4] transition-colors" href="#">Support</a>
+</div>
+</footer>
+</body></html>

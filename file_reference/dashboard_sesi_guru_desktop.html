@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Affectra - Riwayat Sesi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-low": "#f5f2fe",
+                        "surface-bright": "#fcf8ff",
+                        "primary": "#4648d4",
+                        "on-primary-fixed-variant": "#2f2ebe",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#c0c1ff",
+                        "on-tertiary-fixed-variant": "#92002a",
+                        "tertiary-fixed": "#ffdadb",
+                        "surface-container": "#efecf8",
+                        "on-secondary-fixed-variant": "#5516be",
+                        "outline-variant": "#c7c4d7",
+                        "surface-container-highest": "#e4e1ed",
+                        "secondary-container": "#8455ef",
+                        "primary-fixed": "#e1e0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#fffbff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb2b7",
+                        "on-tertiary-fixed": "#40000d",
+                        "on-primary-fixed": "#07006c",
+                        "on-background": "#1b1b23",
+                        "surface-dim": "#dbd8e4",
+                        "on-secondary-container": "#fffbff",
+                        "primary-container": "#6063ee",
+                        "on-primary": "#ffffff",
+                        "outline": "#767586",
+                        "inverse-primary": "#c0c1ff",
+                        "surface-tint": "#494bd6",
+                        "secondary-fixed": "#e9ddff",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "surface": "#fcf8ff",
+                        "surface-variant": "#e4e1ed",
+                        "secondary-fixed-dim": "#d0bcff",
+                        "on-surface-variant": "#464554",
+                        "on-primary-container": "#fffbff",
+                        "tertiary-container": "#dc2c4f",
+                        "on-secondary-fixed": "#23005c",
+                        "on-error": "#ffffff",
+                        "background": "#fcf8ff",
+                        "inverse-on-surface": "#f2effb",
+                        "inverse-surface": "#303038",
+                        "tertiary": "#b90538",
+                        "surface-container-high": "#e9e6f3",
+                        "secondary": "#6b38d4",
+                        "on-surface": "#1b1b23"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Top Navigation Bar -->
+<header class="bg-[#FCF8FF]/80 dark:bg-slate-950/80 backdrop-blur-xl docked full-width top-0 sticky z-50 bg-gradient-to-b from-[#F5F2FE] to-transparent shadow-[0px_12px_32px_rgba(27,27,35,0.06)] h-16 w-full flex justify-between items-center px-8">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black tracking-tighter text-indigo-700 dark:text-indigo-300">Affectra</span>
+<nav class="hidden md:flex gap-6 items-center font-['Inter'] antialiased text-sm font-medium tracking-tight">
+<a class="text-[#464554] dark:text-slate-400 hover:text-indigo-500 transition-colors" href="#">Dashboard</a>
+<a class="text-indigo-700 dark:text-indigo-300 font-bold border-b-2 border-indigo-600 pb-1" href="#">Session History</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-white/50 p-2 rounded-full transition-all active:scale-95 duration-200">notifications</button>
+<div class="flex items-center gap-3 ml-2 border-l border-outline-variant/30 pl-4">
+<img alt="Student Profile" class="w-8 h-8 rounded-full border border-indigo-100" data-alt="Close-up portrait of a cheerful high school student with a warm smile and soft natural indoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJR7ayuE8MzarQ783CwwZrb9WT2eHuidmvk2idKsyhe7t5wPQfLH4mz1qQpgINkeeHRb1VjsabH-pvMOU3e6ccR1QZFPhRzNxePIFpGwxKo-gzXHzcO8pj9dB7M0Ma7D2cPZ5SjTDMNsxqql8ADfPRcd3aDSpBjMw5bOTbGDySZFZP_YsFl4VxOzjY3RRMFHn4Tu8jZZtbm9NRlwF84VDFxZ3y5uU4xGSF0aVGkn4r7TTjkHCmC-wVY1IjrRUNEB_vk82iP1w4Eg"/>
+<span class="text-sm font-semibold text-on-surface hidden sm:block">Ahmad</span>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8 pb-32">
+<!-- Header Section -->
+<div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface mb-2">Riwayat Sesi</h1>
+<p class="text-on-surface-variant font-medium">Lihat perkembangan afektifmu dari setiap sesi pembelajaran.</p>
+</div>
+<!-- Summary Stats -->
+<div class="flex gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-[0px_12_32px_rgba(27,27,35,0.06)] min-w-[160px]">
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Total Sesi</p>
+<div class="flex items-center gap-2">
+<span class="text-3xl font-bold text-primary">42</span>
+<span class="material-symbols-outlined text-primary-container" data-icon="auto_stories">auto_stories</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-[0px_12_32px_rgba(27,27,35,0.06)] min-w-[160px]">
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Rata-rata Hasil</p>
+<div class="flex items-center gap-2">
+<span class="text-3xl font-bold text-secondary">94%</span>
+<span class="material-symbols-outlined text-secondary-container" data-icon="trending_up">trending_up</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Filter & Search Section -->
+<section class="mb-8 flex flex-col md:flex-row gap-4 items-center bg-surface-container-low p-4 rounded-2xl">
+<div class="relative w-full md:w-96 group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl py-3 pl-12 pr-4 focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline-variant transition-all" placeholder="Cari topik atau materi..." type="text"/>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<select class="flex-1 md:flex-none bg-surface-container-lowest border-none rounded-xl py-3 px-4 text-on-surface-variant font-medium focus:ring-2 focus:ring-primary/20 cursor-pointer">
+<option>Semua Mata Pelajaran</option>
+<option>Biologi</option>
+<option>Fisika</option>
+<option>Kimia</option>
+</select>
+<button class="bg-surface-container-lowest p-3 rounded-xl hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="calendar_month">calendar_month</span>
+</button>
+</div>
+</section>
+<!-- Session List -->
+<div class="space-y-4">
+<!-- Table Header (Hidden on Mobile) -->
+<div class="hidden md:grid grid-cols-12 px-8 py-3 text-xs font-bold uppercase tracking-widest text-outline">
+<div class="col-span-4">Mata Pelajaran &amp; Topik</div>
+<div class="col-span-2 text-center">Pertemuan</div>
+<div class="col-span-3">Tingkat Afektif</div>
+<div class="col-span-2 text-center">Tanggal</div>
+<div class="col-span-1 text-right">Aksi</div>
+</div>
+<!-- Session Row 1 -->
+<div class="group bg-surface-container-lowest hover:bg-surface-container-high transition-all duration-300 p-6 md:p-8 rounded-2xl flex flex-col md:grid md:grid-cols-12 items-center gap-4 shadow-[0px_4px_12px_rgba(27,27,35,0.02)]">
+<div class="col-span-4 flex items-center gap-4 w-full">
+<div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-3xl" data-icon="biotech">biotech</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface text-lg leading-tight">Biologi</h3>
+<p class="text-sm text-on-surface-variant">Fotosintesis: Siklus Calvin</p>
+</div>
+</div>
+<div class="col-span-2 text-center">
+<span class="bg-surface-container text-on-surface-variant text-xs font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Pertemuan 2/4</span>
+</div>
+<div class="col-span-3 w-full">
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-secondary/10 text-secondary text-sm font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                            Valuing
+                        </span>
+<div class="flex-1 bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full w-[85%]"></div>
+</div>
+</div>
+</div>
+<div class="col-span-2 text-center text-sm font-medium text-on-surface-variant">
+                    12 Okt 2023
+                </div>
+<div class="col-span-1 text-right w-full md:w-auto">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Session Row 2 -->
+<div class="group bg-surface-container-lowest hover:bg-surface-container-high transition-all duration-300 p-6 md:p-8 rounded-2xl flex flex-col md:grid md:grid-cols-12 items-center gap-4 shadow-[0px_4px_12px_rgba(27,27,35,0.02)]">
+<div class="col-span-4 flex items-center gap-4 w-full">
+<div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-amber-600">
+<span class="material-symbols-outlined text-3xl" data-icon="speed">speed</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface text-lg leading-tight">Fisika</h3>
+<p class="text-sm text-on-surface-variant">Dinamika Partikel: Hukum Newton</p>
+</div>
+</div>
+<div class="col-span-2 text-center">
+<span class="bg-surface-container text-on-surface-variant text-xs font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Pertemuan 1/4</span>
+</div>
+<div class="col-span-3 w-full">
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                            Responding
+                        </span>
+<div class="flex-1 bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-[92%]"></div>
+</div>
+</div>
+</div>
+<div class="col-span-2 text-center text-sm font-medium text-on-surface-variant">
+                    10 Okt 2023
+                </div>
+<div class="col-span-1 text-right w-full md:w-auto">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Session Row 3 -->
+<div class="group bg-surface-container-lowest hover:bg-surface-container-high transition-all duration-300 p-6 md:p-8 rounded-2xl flex flex-col md:grid md:grid-cols-12 items-center gap-4 shadow-[0px_4px_12px_rgba(27,27,35,0.02)]">
+<div class="col-span-4 flex items-center gap-4 w-full">
+<div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-purple-600">
+<span class="material-symbols-outlined text-3xl" data-icon="science">science</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface text-lg leading-tight">Kimia</h3>
+<p class="text-sm text-on-surface-variant">Struktur Atom: Model Bohr</p>
+</div>
+</div>
+<div class="col-span-2 text-center">
+<span class="bg-surface-container text-on-surface-variant text-xs font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Pertemuan 4/4</span>
+</div>
+<div class="col-span-3 w-full">
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-700 text-sm font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                            Valuing
+                        </span>
+<div class="flex-1 bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-emerald-500 h-full rounded-full w-[96%]"></div>
+</div>
+</div>
+</div>
+<div class="col-span-2 text-center text-sm font-medium text-on-surface-variant">
+                    08 Okt 2023
+                </div>
+<div class="col-span-1 text-right w-full md:w-auto">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Session Row 4 -->
+<div class="group bg-surface-container-lowest hover:bg-surface-container-high transition-all duration-300 p-6 md:p-8 rounded-2xl flex flex-col md:grid md:grid-cols-12 items-center gap-4 shadow-[0px_4px_12px_rgba(27,27,35,0.02)]">
+<div class="col-span-4 flex items-center gap-4 w-full">
+<div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-3xl" data-icon="microbiology">microbiology</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface text-lg leading-tight">Biologi</h3>
+<p class="text-sm text-on-surface-variant">Sel Hewan &amp; Tumbuhan</p>
+</div>
+</div>
+<div class="col-span-2 text-center">
+<span class="bg-surface-container text-on-surface-variant text-xs font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Pertemuan 1/4</span>
+</div>
+<div class="col-span-3 w-full">
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-blue-100 text-blue-700 text-sm font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                            Receiving
+                        </span>
+<div class="flex-1 bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-blue-500 h-full rounded-full w-[72%]"></div>
+</div>
+</div>
+</div>
+<div class="col-span-2 text-center text-sm font-medium text-on-surface-variant">
+                    05 Okt 2023
+                </div>
+<div class="col-span-1 text-right w-full md:w-auto">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-12 flex justify-center items-center gap-2">
+<button class="p-2 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="w-10 h-10 rounded-xl bg-primary text-on-primary font-bold">1</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant font-bold">2</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant font-bold">3</button>
+<button class="p-2 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#FFFFFF]/60 backdrop-blur-xl border-t border-[#C7C4D7]/15 shadow-[0px_-12px_32px_rgba(27,27,35,0.06)] rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-[#464554] dark:text-slate-500 px-4 py-2 hover:bg-[#F5F2FE] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#F5F2FE] dark:bg-indigo-900/30 text-[#4648D4] dark:text-indigo-300 rounded-xl px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#464554] dark:text-slate-500 px-4 py-2 hover:bg-[#F5F2FE] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#464554] dark:text-slate-500 px-4 py-2 hover:bg-[#F5F2FE] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Profile</span>
+</a>
+</nav>
+</body></html>
